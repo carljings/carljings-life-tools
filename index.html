@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7f5">
+  <meta name="description" content="按出行、购物、餐饮、娱乐等生活场景，查找国内 MCP、Skills 与 CLI 工具，了解用途、账号授权和个人数据范围。">
+  <title>生活工具箱 · CarlJings</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#directory">跳至工具目录</a>
+  <div class="page-shell">
+    <header class="site-header">
+      <a class="brand" href="/nav/" aria-label="CarlJings 服务导航">
+        <span class="brand-mark" aria-hidden="true">CJ</span>
+        <span class="brand-name">CarlJings<span class="brand-description">生活工具箱</span></span>
+      </a>
+      <nav class="header-nav" aria-label="页面导航"><a href="#about">收录说明</a><a href="/nav/">返回服务导航 <span aria-hidden="true">↗</span></a></nav>
+    </header>
+    <main>
+      <section class="intro" aria-labelledby="page-title">
+        <div>
+          <h1 id="page-title">生活里的事，<br><span>找个工具来帮忙。</span></h1>
+          <p>查车票、看订单、点咖啡、整理笔记。<br class="desktop-break">从生活场景出发，找到适合你的 AI 工具。</p>
+        </div>
+        <div class="search-panel">
+          <label for="search">今天想做什么？</label>
+          <div class="search-wrap"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg><input type="search" id="search" placeholder="搜品牌、用途：淘宝、候补、酒店…" autocomplete="off" aria-controls="results"><kbd aria-hidden="true">/</kbd></div>
+          <div class="quick-search" aria-label="常见需求"><span>试试</span><button data-query="" data-personal="available">个人数据</button><button data-query="酒店">订酒店</button><button data-query="咖啡">点咖啡</button><button data-query="笔记">看笔记</button></div>
+        </div>
+      </section>
+      <div class="catalog-layout">
+        <aside class="scene-sidebar" aria-label="按生活场景查找">
+          <p class="sidebar-label">生活场景</p>
+          <nav id="categories" class="categories" aria-label="生活场景筛选"></nav>
+          <p class="sidebar-note">先看能做什么，<br>再选 MCP、Skill 或 CLI。</p>
+        </aside>
+        <section id="directory" class="directory" aria-label="工具目录">
+          <div class="directory-head"><div><h2 id="view-title">全部生活场景</h2><p id="view-description">把日常需求与工具能力对上号。</p></div><span id="result-count" role="status" aria-live="polite">正在读取目录…</span></div>
+          <div class="toolbar" id="toolbar" hidden>
+            <div class="select-group"><label for="personal-filter">个人数据</label><select id="personal-filter"><option value="all">全部能力</option><option value="available">可读个人数据（含部分）</option><option value="no">公开信息 / 无个人查询</option><option value="unknown">范围待核实</option></select></div>
+            <div class="select-group"><label for="source-filter">来源</label><select id="source-filter"><option value="all">全部来源</option><option value="official">官方来源</option><option value="community">社区项目</option><option value="unverified">归属待核</option><option value="platform">平台内服务</option></select></div>
+            <button class="clear-button" id="clear-filters" type="button" hidden>清除筛选</button>
+          </div>
+          <p class="reading-note">收录是参考，接入前需授权。标注“可读个人数据”的项目也有各自范围，展开查看说明。</p>
+          <div id="loading" class="message-state"><p>正在加载生活工具目录…</p></div>
+          <div id="load-error" class="message-state" hidden><h3>目录暂时没加载出来</h3><p>请重新加载，或查看完整研究清单。</p><button id="retry" class="primary-button" type="button">重新加载</button><a href="./catalog.md">查看文字版</a></div>
+          <div id="empty" class="message-state" hidden><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="21" cy="21" r="13"/><path d="m31 31 10 10M16 21h10"/></svg><h3>暂时没有匹配的工具</h3><p>试试品牌简称、换个场景，或清除筛选。</p><button id="empty-reset" class="primary-button" type="button">查看全部工具</button></div>
+          <div id="results"></div>
+          <noscript><p class="message-state">浏览和筛选目录需要 JavaScript。你也可以直接<a href="./catalog.md">阅读完整文字清单</a>。</p></noscript>
+        </section>
+      </div>
+      <section class="about" id="about" aria-labelledby="about-title">
+        <div class="about-intro"><h2 id="about-title">知道它能做什么，<br><span>也知道做到哪里。</span></h2><p>这是经过来源核查的工具目录，不是账号连接器。<br>浏览本页不会登录你的账号，也不会创建订单。</p><a href="./catalog.md" class="text-link">阅读完整研究清单 <span aria-hidden="true">↗</span></a></div>
+        <div class="about-details"><h3>怎么看这些标签</h3><dl><div><dt>官方来源</dt><dd>有品牌官网、组织仓库或官方发布渠道作为依据；社区包装单独标注。</dd></div><div><dt>可读个人数据</dt><dd>授权后可读特定账号数据。购物车、当前订单、全部历史记录并不是同一种能力。</dd></div><div><dt>核查范围</dt><dd>已阅读公开文档，部分查看了关键源码；尚未对你的账号完成逐项登录和业务实测。</dd></div></dl></div>
+      </section>
+      <section class="discovery" aria-labelledby="discovery-title"><div class="discovery-heading"><h2 id="discovery-title">继续发现</h2><p>这些目录适合找线索，具体能力仍以原项目为准。</p></div><div id="directories" class="directory-links"></div></section>
+      <details class="scope-notes"><summary>尚待核实的项目与收录边界</summary><div id="scope-notes"></div></details>
+    </main>
+    <footer><span>CarlJings · 生活工具箱</span><span>内容核查 <time id="updated" datetime="2026-09-23">2026-09-23</time></span><a href="/nav/">我的服务</a></footer>
+  </div>
+</body>
+</html>

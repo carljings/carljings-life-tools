@@ -1,0 +1,2342 @@
+{
+  "updated": "2026-09-23",
+  "categories": [
+    {
+      "id": "travel",
+      "name": "出行旅游",
+      "description": "车票、酒店、旅行规划与个人行程查询。"
+    },
+    {
+      "id": "shopping",
+      "name": "购物快递",
+      "description": "商品比价、购物车、订单与包裹物流。"
+    },
+    {
+      "id": "food",
+      "name": "餐饮外卖",
+      "description": "咖啡外卖、餐饮优惠与相关订单。"
+    },
+    {
+      "id": "maps",
+      "name": "地图周边",
+      "description": "地点搜索、天气与出行路线。"
+    },
+    {
+      "id": "entertainment",
+      "name": "娱乐阅读",
+      "description": "视频、社交内容、书架与阅读笔记。"
+    },
+    {
+      "id": "work",
+      "name": "办公学习",
+      "description": "文档、日程、知识与资料搜索。"
+    },
+    {
+      "id": "storage",
+      "name": "文件网盘",
+      "description": "个人文件搜索、备份与分享。"
+    },
+    {
+      "id": "payment",
+      "name": "支付接入",
+      "description": "支付与收款开发，区分商户和个人用途。"
+    }
+  ],
+  "tools": [
+    {
+      "id": "rail-public-mcp",
+      "name": "12306 公开余票 MCP",
+      "category": "travel",
+      "summary": "车站、直达余票、中转、经停查询",
+      "formats": [
+        "MCP"
+      ],
+      "sourceType": "community",
+      "personal": "no",
+      "personalNote": "公开余票与经停查询，不登录，不读个人订单。",
+      "auth": "通常无需个人账号登录",
+      "limits": "查询型，一般不需要个人登录；非铁路官方授权服务，不含购票；网页查询接口可能变化或限流",
+      "evidence": "code",
+      "url": "https://github.com/Joooook/12306-mcp",
+      "links": [
+        {
+          "label": "Joooook/12306-mcp",
+          "url": "https://github.com/Joooook/12306-mcp"
+        }
+      ],
+      "keywords": [
+        "12306 公开余票 MCP",
+        "订单"
+      ],
+      "featured": true
+    },
+    {
+      "id": "rail-public-skill",
+      "name": "12306 公开余票 Skill",
+      "category": "travel",
+      "summary": "直达、中转、经停、站点查询",
+      "formats": [
+        "Skill"
+      ],
+      "sourceType": "community",
+      "personal": "no",
+      "personalNote": "公开余票查询，不读取本人候补，也不购票。",
+      "auth": "通常无需个人账号，需 Python 查询环境",
+      "limits": "Python 查询脚本；无需把个人 12306 密码交给 Agent；不能下单",
+      "evidence": "code",
+      "url": "https://github.com/Joooook/12306-skill",
+      "links": [
+        {
+          "label": "Joooook/12306-skill",
+          "url": "https://github.com/Joooook/12306-skill"
+        },
+        {
+          "label": "SKILL.md",
+          "url": "https://github.com/Joooook/12306-skill/blob/main/SKILL.md"
+        }
+      ],
+      "keywords": [
+        "12306 公开余票 Skill",
+        "12306",
+        "候补"
+      ],
+      "featured": false
+    },
+    {
+      "id": "rail-route-skill",
+      "name": "12306 行程组合",
+      "category": "travel",
+      "summary": "余票与行程组合策略查询",
+      "formats": [
+        "Skill"
+      ],
+      "sourceType": "community",
+      "personal": "no",
+      "personalNote": "查余票与行程组合，不读个人订单或抢票。",
+      "auth": "公开余票查询，未提供个人账号登录",
+      "limits": "项目明确只查询、不购票/抢票；方案仍需遵守铁路乘车、补票规则",
+      "evidence": "docs",
+      "url": "https://github.com/ArtLjn/12306-Skill",
+      "links": [
+        {
+          "label": "ArtLjn/12306-Skill",
+          "url": "https://github.com/ArtLjn/12306-Skill"
+        }
+      ],
+      "keywords": [
+        "12306 行程组合",
+        "订单"
+      ],
+      "featured": false
+    },
+    {
+      "id": "ctrip-hotel",
+      "name": "携程酒店查价",
+      "category": "travel",
+      "summary": "浏览携程酒店页面、筛选房型/等级、提取价格",
+      "formats": [
+        "MCP",
+        "Skill"
+      ],
+      "sourceType": "community",
+      "personal": "no",
+      "personalNote": "登录后读取酒店报价，未见个人订单或其他私人记录查询。",
+      "auth": "本人携程网页登录态和浏览器",
+      "limits": "需要真实浏览器和携程登录态；第三方浏览器自动化；未核实订单提交能力",
+      "evidence": "docs",
+      "url": "https://github.com/bianwuqiong/ctrip-hotel-skill",
+      "links": [
+        {
+          "label": "携程酒店查价 Skill",
+          "url": "https://github.com/bianwuqiong/ctrip-hotel-skill"
+        },
+        {
+          "label": "SKILL.md",
+          "url": "https://github.com/bianwuqiong/ctrip-hotel-skill/blob/master/SKILL.md"
+        }
+      ],
+      "keywords": [
+        "携程酒店查价",
+        "酒店",
+        "订单"
+      ],
+      "featured": false
+    },
+    {
+      "id": "ctrip-wendao-connector",
+      "name": "携程问道连接器",
+      "category": "travel",
+      "summary": "旅行规划、酒店/机票/景点查询与推荐",
+      "formats": [
+        "Skill",
+        "API"
+      ],
+      "sourceType": "community",
+      "personal": "no",
+      "personalNote": "旅行搜索与推荐，未见个人历史订单工具。",
+      "auth": "携程问道 API Key 或连接器授权",
+      "limits": "使用 WENDAO_API_KEY / 连接器授权；代码宿主不是携程官方组织，不能凭作者字段认定官方；返回预订链接不等于代下单",
+      "evidence": "docs",
+      "url": "https://github.com/infometa/workbuddyskills/blob/main/connectors/ctrip-wendao/skills/SKILL.md",
+      "links": [
+        {
+          "label": "携程问道连接器 Skill",
+          "url": "https://github.com/infometa/workbuddyskills/blob/main/connectors/ctrip-wendao/skills/SKILL.md"
+        }
+      ],
+      "keywords": [
+        "携程问道连接器",
+        "酒店",
+        "机票",
+        "订单"
+      ],
+      "featured": false
+    },
+    {
+      "id": "flyai",
+      "name": "FlyAI 旅行助手",
+      "category": "travel",
+      "summary": "搜索飞猪库存相关机票、酒店和旅游产品，获取预订跳转。",
+      "formats": [
+        "Skill",
+        "CLI"
+      ],
+      "sourceType": "official",
+      "personal": "no",
+      "personalNote": "未见本人飞猪历史订单或万豪会员积分接口。",
+      "auth": "服务 Key，增强能力可能另需权限",
+      "limits": "官网直接分发，阿里联系证据已补齐；增强权限待验证。未见本人历史订单或会员积分接口，预订跳转不等于支付。",
+      "evidence": "code",
+      "url": "https://github.com/alibaba-flyai/flyai-skill",
+      "links": [
+        {
+          "label": "FlyAI Skill",
+          "url": "https://github.com/alibaba-flyai/flyai-skill"
+        },
+        {
+          "label": "官网",
+          "url": "https://open.fly.ai/"
+        },
+        {
+          "label": "服务条款",
+          "url": "https://terms.alicdn.com/legal-agreement/terms/common_product_agreement/20260325103724513/20260325103724513.html"
+        }
+      ],
+      "keywords": [
+        "FlyAI 旅行助手",
+        "酒店",
+        "机票",
+        "订单",
+        "积分",
+        "支付"
+      ],
+      "featured": true
+    },
+    {
+      "id": "tongcheng-connector",
+      "name": "同程程心连接器",
+      "category": "travel",
+      "summary": "机票、火车、酒店、景区等查询及跳转入口",
+      "formats": [
+        "Skill",
+        "平台内"
+      ],
+      "sourceType": "platform",
+      "personal": "unknown",
+      "personalNote": "宿主内旅行查询，个人历史订单能力未核实。",
+      "auth": "WorkBuddy 连接器授权及 Token",
+      "limits": "元数据署名同程，但这是第三方汇集仓库；依赖 WorkBuddy 连接器授权和 token，不能保证复制 SKILL.md 后在其他宿主直接工作",
+      "evidence": "docs",
+      "url": "https://github.com/infometa/workbuddyskills/blob/main/connectors/tc-chengxin/skills/SKILL.md",
+      "links": [
+        {
+          "label": "同程 chengxin 连接器 Skill",
+          "url": "https://github.com/infometa/workbuddyskills/blob/main/connectors/tc-chengxin/skills/SKILL.md"
+        }
+      ],
+      "keywords": [
+        "同程程心连接器",
+        "酒店",
+        "机票",
+        "订单"
+      ],
+      "featured": false
+    },
+    {
+      "id": "ride-didi",
+      "name": "滴滴出行",
+      "category": "travel",
+      "summary": "估价、叫车/预约、订单和司机查询、取消等",
+      "formats": [
+        "MCP",
+        "Skill"
+      ],
+      "sourceType": "official",
+      "personal": "limited",
+      "personalNote": "可查当前账号未完成订单及司机信息，不含全部历史行程。",
+      "auth": "本人滴滴 App 扫码取得 MCP Key",
+      "limits": "可查当前订单与司机信息；历史订单请在 App 查看。叫车、取消可能产生费用，与只读查询分开处理。",
+      "evidence": "docs",
+      "url": "https://mcp.didichuxing.com/api",
+      "links": [
+        {
+          "label": "滴滴官方 MCP 文档",
+          "url": "https://mcp.didichuxing.com/api"
+        },
+        {
+          "label": "滴滴 Skill",
+          "url": "https://github.com/didi/didi-ride-skill"
+        }
+      ],
+      "keywords": [
+        "滴滴出行",
+        "订单"
+      ],
+      "featured": true
+    },
+    {
+      "id": "tuniu",
+      "name": "途牛旅行",
+      "category": "travel",
+      "summary": "酒店、机票、门票、火车、邮轮、度假查询及相关订单操作",
+      "formats": [
+        "MCP",
+        "Skill",
+        "CLI"
+      ],
+      "sourceType": "official",
+      "personal": "unknown",
+      "personalNote": "有建单与取消能力，未确认现有个人订单读取或App历史订单范围。",
+      "auth": "途牛开放平台账号、API Key 和产品权限",
+      "limits": "开放平台账号、API Key、对应产品域权限；下单需要旅客/联系人信息；创建订单、取消和最终支付是不同步骤",
+      "evidence": "docs",
+      "url": "https://open.tuniu.com/mcp/docs/",
+      "links": [
+        {
+          "label": "途牛开放平台",
+          "url": "https://open.tuniu.com/mcp/docs/"
+        },
+        {
+          "label": "tuniucorp/tuniu-cli",
+          "url": "https://github.com/tuniucorp/tuniu-cli"
+        },
+        {
+          "label": "SKILL",
+          "url": "https://github.com/tuniucorp/tuniu-cli/blob/main/SKILL.md"
+        }
+      ],
+      "keywords": [
+        "途牛旅行",
+        "酒店",
+        "机票",
+        "订单",
+        "支付"
+      ],
+      "featured": false
+    },
+    {
+      "id": "variflight",
+      "name": "飞常准与联程查询",
+      "category": "travel",
+      "summary": "航班、状态、价格等出行信息；TripMatch 扩展航班＋铁路联程查询",
+      "formats": [
+        "MCP"
+      ],
+      "sourceType": "official",
+      "personal": "no",
+      "personalNote": "查询航班及联程产品，不代表个人机票订单读取。",
+      "auth": "飞常准 API Key 及对应配额",
+      "limits": "需 VARIFLIGHT_API_KEY，配额和商业权限须确认；不应从“航班搜索”推导出票能力；公开仓库存在不代表高频维护",
+      "evidence": "docs",
+      "url": "https://github.com/variflight/variflight-mcp",
+      "links": [
+        {
+          "label": "飞常准 MCP",
+          "url": "https://github.com/variflight/variflight-mcp"
+        },
+        {
+          "label": "TripMatch MCP",
+          "url": "https://github.com/variflight/tripmatch-mcp"
+        }
+      ],
+      "keywords": [
+        "飞常准与联程查询",
+        "机票",
+        "订单"
+      ],
+      "featured": false
+    },
+    {
+      "id": "amap",
+      "name": "高德地图",
+      "category": "maps",
+      "summary": "POI、地址解析、路线、天气、专属地图、导航/打车唤端链接",
+      "formats": [
+        "MCP"
+      ],
+      "sourceType": "official",
+      "personal": "no",
+      "personalNote": "地点与路线查询，打车跳转不等于个人订单。",
+      "auth": "高德开放平台 Key 和接口权限",
+      "limits": "需高德开放平台 Key、相应权限与配额；打车唤端链接不等于已经叫到车或付款",
+      "evidence": "docs",
+      "url": "https://lbs.amap.com/api/mcp-server/summary",
+      "links": [
+        {
+          "label": "高德 MCP 概述",
+          "url": "https://lbs.amap.com/api/mcp-server/summary"
+        },
+        {
+          "label": "接入文档",
+          "url": "https://lbs.amap.com/api/mcp-server/gettingstarted"
+        }
+      ],
+      "keywords": [
+        "高德地图",
+        "订单"
+      ],
+      "featured": true
+    },
+    {
+      "id": "baidu-maps",
+      "name": "百度地图",
+      "category": "maps",
+      "summary": "地点、路线、地理编码、天气等",
+      "formats": [
+        "MCP"
+      ],
+      "sourceType": "official",
+      "personal": "no",
+      "personalNote": "地点、路线与天气查询，不读个人出行订单。",
+      "auth": "百度地图开放平台 AK",
+      "limits": "需服务器端 AK；账号配额、商业使用和接口权限单独确认",
+      "evidence": "docs",
+      "url": "https://github.com/baidu-maps/mcp",
+      "links": [
+        {
+          "label": "百度地图 MCP",
+          "url": "https://github.com/baidu-maps/mcp"
+        },
+        {
+          "label": "官方接入",
+          "url": "https://lbs.baidu.com/docs/ai?title=mcpserver/quickstart"
+        }
+      ],
+      "keywords": [
+        "百度地图",
+        "订单"
+      ],
+      "featured": false
+    },
+    {
+      "id": "tencent-maps",
+      "name": "腾讯位置服务",
+      "category": "maps",
+      "summary": "地址、POI、公交/驾车/步骑行、距离矩阵、天气等",
+      "formats": [
+        "MCP"
+      ],
+      "sourceType": "official",
+      "personal": "no",
+      "personalNote": "位置与路线查询，未见个人历史行程工具。",
+      "auth": "腾讯位置服务 Key 和接口权限",
+      "limits": "Key 与对应 WebServiceAPI 权限/配额；普通与高级接口门槛不同；文档支持 SSE / Streamable HTTP",
+      "evidence": "docs",
+      "url": "https://lbs.qq.com/service/MCPServer/MCPServerGuide/overview",
+      "links": [
+        {
+          "label": "腾讯位置服务 MCP",
+          "url": "https://lbs.qq.com/service/MCPServer/MCPServerGuide/overview"
+        }
+      ],
+      "keywords": [
+        "腾讯位置服务",
+        "文档"
+      ],
+      "featured": false
+    },
+    {
+      "id": "luckin",
+      "name": "瑞幸咖啡",
+      "category": "food",
+      "summary": "找门店、选商品、优惠、创建/查询订单",
+      "formats": [
+        "MCP"
+      ],
+      "sourceType": "official",
+      "personal": "limited",
+      "personalNote": "可查相关订单，不能据此承诺列出全部历史订单。",
+      "auth": "官方平台登录授权及 Token",
+      "limits": "登录后取得 Bearer Token；订单及支付按官方流程在用户确认后完成，本次未实测支付；不能解释成任意自动扣款授权。官网称登录态可保留一个月，实际以账户策略为准",
+      "evidence": "docs",
+      "url": "https://open.lkcoffee.com/",
+      "links": [
+        {
+          "label": "瑞幸 AI 开放平台",
+          "url": "https://open.lkcoffee.com/"
+        },
+        {
+          "label": "MCP 入口",
+          "url": "https://open.lkcoffee.com/mcp"
+        }
+      ],
+      "keywords": [
+        "瑞幸咖啡",
+        "订单",
+        "支付"
+      ],
+      "featured": true
+    },
+    {
+      "id": "luckin-community",
+      "name": "瑞幸点单社区 Skill",
+      "category": "food",
+      "summary": "下单流程、支付二维码/状态、取餐码等编排",
+      "formats": [
+        "Skill"
+      ],
+      "sourceType": "community",
+      "personal": "limited",
+      "personalNote": "围绕官方下单流程查支付状态和取餐码，历史订单范围未核实。",
+      "auth": "瑞幸官方 Token",
+      "limits": "Skill 作者不是瑞幸；仍需官方 Token，安装前审查脚本和凭据保存方式；不是独立新增的官方服务",
+      "evidence": "docs",
+      "url": "https://github.com/LiuZiqi-dual/luckin-coffee",
+      "links": [
+        {
+          "label": "瑞幸 Skill 包装器",
+          "url": "https://github.com/LiuZiqi-dual/luckin-coffee"
+        }
+      ],
+      "keywords": [
+        "瑞幸点单社区 Skill",
+        "订单",
+        "支付"
+      ],
+      "featured": false
+    },
+    {
+      "id": "mcdonalds",
+      "name": "麦当劳中国",
+      "category": "food",
+      "summary": "查询本人优惠券、积分、地址与相关订单，也支持选餐试算。",
+      "formats": [
+        "MCP"
+      ],
+      "sourceType": "official",
+      "personal": "yes",
+      "personalNote": "可查本人优惠券、积分、地址及商城近一年订单；普通点餐查单需订单号。",
+      "auth": "手机号验证、激活官方 Token 并接受服务协议",
+      "limits": "手机号登录、激活 Token、接受服务协议；创建订单可返回支付链接，不代表已付款；文档明确个人示例使用有非商业限制。当前 README 还列 MCP 协议兼容版本限制，接入时需检查",
+      "evidence": "docs",
+      "url": "https://open.mcd.cn/mcp",
+      "links": [
+        {
+          "label": "麦当劳中国门户",
+          "url": "https://open.mcd.cn/mcp"
+        },
+        {
+          "label": "官方文档仓库",
+          "url": "https://github.com/M-China/mcd-mcp-server"
+        }
+      ],
+      "keywords": [
+        "麦当劳中国",
+        "订单",
+        "优惠券",
+        "积分",
+        "文档",
+        "支付"
+      ],
+      "featured": true
+    },
+    {
+      "id": "mcdonalds-community",
+      "name": "麦当劳点单社区 Skills",
+      "category": "food",
+      "summary": "把官方领券、点餐、查单工具编排成操作流程",
+      "formats": [
+        "Skill"
+      ],
+      "sourceType": "community",
+      "personal": "limited",
+      "personalNote": "编排官方领券、点餐和查单，范围取决于所选包装。",
+      "auth": "麦当劳官方 Token",
+      "limits": "不把这些个人仓库标成麦当劳官方；仍需官方 Token；工具数量以当次 tools/list 为准，不照抄旧数字",
+      "evidence": "docs",
+      "url": "https://github.com/ArisuMika520/mcd-skill",
+      "links": [
+        {
+          "label": "麦当劳 Skill 示例",
+          "url": "https://github.com/ArisuMika520/mcd-skill"
+        },
+        {
+          "label": "麦乐送场景 Skill",
+          "url": "https://github.com/EEvinci/mcdonalds-order-skill"
+        }
+      ],
+      "keywords": [
+        "麦当劳点单社区 Skills"
+      ],
+      "featured": false
+    },
+    {
+      "id": "meituan-coupon",
+      "name": "美团红包",
+      "category": "food",
+      "summary": "领取红包/优惠券，查询领取状态和有效期",
+      "formats": [
+        "Skill"
+      ],
+      "sourceType": "official",
+      "personal": "limited",
+      "personalNote": "查本人红包领取状态和有效期，不是全部外卖订单查询。",
+      "auth": "手机号验证码和本人账号授权",
+      "limits": "需手机号验证码和账号授权；有活动、次数等限制。这个具体 Skill 不是完整的外卖选菜/支付接口",
+      "evidence": "docs",
+      "url": "https://github.com/Meituan-Open-Platform/meituan-coupon",
+      "links": [
+        {
+          "label": "美团官方红包 Skill",
+          "url": "https://github.com/Meituan-Open-Platform/meituan-coupon"
+        },
+        {
+          "label": "品牌服务规则",
+          "url": "https://open-pepper.meituan.com/eds/rules/meituan-coupon-skill-service-rule.html"
+        }
+      ],
+      "keywords": [
+        "美团红包",
+        "订单",
+        "优惠券",
+        "外卖",
+        "支付"
+      ],
+      "featured": false
+    },
+    {
+      "id": "meituan-errand",
+      "name": "美团跑腿",
+      "category": "food",
+      "summary": "帮取送、帮买等跑腿需求、报价预览、提交订单",
+      "formats": [
+        "Skill",
+        "API"
+      ],
+      "sourceType": "official",
+      "personal": "unknown",
+      "personalNote": "已核授权、报价和提交订单，个人已有订单读取范围仍待核实。",
+      "auth": "美团 App 扫码及业务授权",
+      "limits": "美团 App 扫码/授权、业务 Token；必须先预览再确认提交。不是美团外卖菜单 MCP，也不是自动付费的无限授权",
+      "evidence": "docs",
+      "url": "https://github.com/meituan/MT-Paotui-For-Client",
+      "links": [
+        {
+          "label": "美团官方跑腿 Skill",
+          "url": "https://github.com/meituan/MT-Paotui-For-Client"
+        },
+        {
+          "label": "SKILL.md",
+          "url": "https://github.com/meituan/MT-Paotui-For-Client/blob/main/SKILL.md"
+        }
+      ],
+      "keywords": [
+        "美团跑腿",
+        "订单",
+        "外卖"
+      ],
+      "featured": false
+    },
+    {
+      "id": "taobao-delivery",
+      "name": "淘宝闪购与饿了么助手",
+      "category": "food",
+      "summary": "搜店、菜单、加购、创建待支付订单",
+      "formats": [
+        "MCP"
+      ],
+      "sourceType": "community",
+      "personal": "unknown",
+      "personalNote": "可在本人会话选菜加购、生成待付款订单；已有个人订单读取未核实。",
+      "auth": "浏览器内手动登录并完成平台验证",
+      "limits": "有头浏览器/noVNC 人工登录、验证码/滑块；项目把最终支付宝付款留给人。登录态及网页选择器不稳定，存在平台风控风险",
+      "evidence": "docs",
+      "url": "https://github.com/ganyu123456/mcp-taobao-server",
+      "links": [
+        {
+          "label": "饿了么/淘宝闪购自动化 MCP",
+          "url": "https://github.com/ganyu123456/mcp-taobao-server"
+        }
+      ],
+      "keywords": [
+        "淘宝闪购与饿了么助手",
+        "订单",
+        "支付"
+      ],
+      "featured": false
+    },
+    {
+      "id": "taobao-search",
+      "name": "淘宝搜索 Skill",
+      "category": "shopping",
+      "summary": "商品搜索、SKU 选择、购物车流程",
+      "formats": [
+        "Skill"
+      ],
+      "sourceType": "community",
+      "personal": "unknown",
+      "personalNote": "使用登录态选商品、操作购物车；已有购物车和订单读取范围未核实。",
+      "auth": "本人淘宝网页登录态",
+      "limits": "需要浏览器账号；加购是写操作，支付另行确认；平台页面/风控会影响稳定性",
+      "evidence": "docs",
+      "url": "https://github.com/newbietan/Taobao-Search-Skill",
+      "links": [
+        {
+          "label": "Taobao Search Skill",
+          "url": "https://github.com/newbietan/Taobao-Search-Skill"
+        }
+      ],
+      "keywords": [
+        "淘宝搜索 Skill",
+        "订单",
+        "购物车",
+        "支付"
+      ],
+      "featured": false
+    },
+    {
+      "id": "xianyu-mcp",
+      "name": "闲鱼 MCP",
+      "category": "shopping",
+      "summary": "闲鱼页面操作与商品发布等",
+      "formats": [
+        "MCP"
+      ],
+      "sourceType": "community",
+      "personal": "limited",
+      "personalNote": "本人商品浏览和发布，购买订单与物流范围未核实。",
+      "auth": "闲鱼扫码登录及独立浏览器会话",
+      "limits": "Go/Rod 浏览器、扫码登录；公开发布会改变账号状态，不能自动批量发货/承诺交易",
+      "evidence": "docs",
+      "url": "https://github.com/babachen/xianyu-mcp",
+      "links": [
+        {
+          "label": "闲鱼 MCP",
+          "url": "https://github.com/babachen/xianyu-mcp"
+        }
+      ],
+      "keywords": [
+        "闲鱼 MCP",
+        "订单",
+        "物流"
+      ],
+      "featured": false
+    },
+    {
+      "id": "parcel-pilot",
+      "name": "个人包裹查询 Parcel Pilot",
+      "category": "shopping",
+      "summary": "整理本人包裹摘要；淘宝已有解析器，京东与菜鸟仍待验证。",
+      "formats": [
+        "MCP"
+      ],
+      "sourceType": "community",
+      "personal": "limited",
+      "personalNote": "淘宝已有订单页物流摘要解析；京东、菜鸟仅框架，待真实账号验证。",
+      "auth": "本人扫码登录，独立浏览器资料目录保存会话",
+      "limits": "社区浏览器方案，京东、菜鸟选择器尚未实号验证，不能视作三平台均已可用。",
+      "evidence": "code",
+      "url": "https://github.com/jieyangxchen/parcel-pilot-mcp",
+      "links": [
+        {
+          "label": "淘宝/京东/菜鸟包裹查询",
+          "url": "https://github.com/jieyangxchen/parcel-pilot-mcp"
+        }
+      ],
+      "keywords": [
+        "个人包裹查询 Parcel Pilot",
+        "订单",
+        "物流"
+      ],
+      "featured": false
+    },
+    {
+      "id": "pdd-merchant",
+      "name": "拼多多商家订单查询",
+      "category": "shopping",
+      "summary": "商家订单、售后等后台读取",
+      "formats": [
+        "MCP"
+      ],
+      "sourceType": "community",
+      "personal": "no",
+      "personalNote": "商家店铺订单和售后，不是消费者“我买的东西”。",
+      "auth": "商家账号和独立浏览器资料目录",
+      "limits": "需要商家账号和单独浏览器 Profile；项目环境偏 Windows＋Chrome，不应直接承诺 Mac 可用；即使只读也涉及买家个人信息",
+      "evidence": "docs",
+      "url": "https://github.com/am-stars/pddshangjiahuotai",
+      "links": [
+        {
+          "label": "拼多多商家后台只读 MCP",
+          "url": "https://github.com/am-stars/pddshangjiahuotai"
+        }
+      ],
+      "keywords": [
+        "拼多多商家订单查询",
+        "订单",
+        "商家"
+      ],
+      "featured": false
+    },
+    {
+      "id": "1688-shopkeeper",
+      "name": "1688 AI 版 Shopkeeper",
+      "category": "shopping",
+      "summary": "搜品、商品详情、经营信息，以及绑定店铺后的铺货",
+      "formats": [
+        "Skill",
+        "CLI"
+      ],
+      "sourceType": "unverified",
+      "personal": "no",
+      "personalNote": "店铺经营信息和铺货属于商家用途，不是消费者私人订单查询。",
+      "auth": "1688 AI 版 App、AK 和店铺授权",
+      "limits": "需要 1688 AI 版 App/AK 与店铺授权；铺货是写操作；仓库非 Alibaba 主组织，不能仅凭命名无条件认定官方；“限时免费”不等于永久政策",
+      "evidence": "docs",
+      "url": "https://github.com/next-1688/1688-shopkeeper",
+      "links": [
+        {
+          "label": "1688 AI 版 Shopkeeper",
+          "url": "https://github.com/next-1688/1688-shopkeeper"
+        }
+      ],
+      "keywords": [
+        "1688 AI 版 Shopkeeper",
+        "订单"
+      ],
+      "featured": false
+    },
+    {
+      "id": "kuaidi100",
+      "name": "快递100",
+      "category": "shopping",
+      "summary": "物流轨迹、运费与时效等查询",
+      "formats": [
+        "MCP"
+      ],
+      "sourceType": "official",
+      "personal": "limited",
+      "personalNote": "按授权业务查运单，不能枚举所有购物账号包裹。",
+      "auth": "快递100 API 授权及对应产品权限",
+      "limits": "需要快递100 API 授权；README 的测试额度不等于长期免费；业务覆盖依已购买/开通产品",
+      "evidence": "docs",
+      "url": "https://github.com/kuaidi100-api/kuaidi100-MCP",
+      "links": [
+        {
+          "label": "快递100 官方 MCP",
+          "url": "https://github.com/kuaidi100-api/kuaidi100-MCP"
+        }
+      ],
+      "keywords": [
+        "快递100",
+        "物流"
+      ],
+      "featured": false
+    },
+    {
+      "id": "alipay-mcp",
+      "name": "支付宝商户支付 MCP",
+      "category": "payment",
+      "summary": "创建网页/手机支付链接、查交易、退款、查退款",
+      "formats": [
+        "MCP"
+      ],
+      "sourceType": "official",
+      "personal": "no",
+      "personalNote": "商户收款和交易查询，不是个人支付宝全部账单。",
+      "auth": "商户应用 ID、应用私钥和支付宝公钥",
+      "limits": "面向收款商户；需要 APPID、应用私钥、支付宝公钥等，官方提供 MCP 场景受限密钥说明；可用工具白名单。不是给任意个人钱包转账的万能接口",
+      "evidence": "docs",
+      "url": "https://www.npmjs.com/package/%40alipay/mcp-server-alipay?activeTab=readme",
+      "links": [
+        {
+          "label": "支付宝支付 MCP 官方发布包",
+          "url": "https://www.npmjs.com/package/%40alipay/mcp-server-alipay?activeTab=readme"
+        },
+        {
+          "label": "支付宝文档",
+          "url": "https://opendocs.alipay.com/open/0go80l"
+        }
+      ],
+      "keywords": [
+        "支付宝商户支付 MCP",
+        "支付"
+      ],
+      "featured": false
+    },
+    {
+      "id": "alipay-payment",
+      "name": "支付宝支付工作流",
+      "category": "payment",
+      "summary": "收银台支付、HTTP 402 支付、钱包开通/授权/绑定等工作流",
+      "formats": [
+        "Skill",
+        "CLI"
+      ],
+      "sourceType": "official",
+      "personal": "unknown",
+      "personalNote": "钱包授权和支付流程已列出，已有个人钱包记录读取范围未核实。",
+      "auth": "对应支付产品、钱包身份和业务授权",
+      "limits": "与“商户接入代码生成”不是同一层；可能涉及真实资金和钱包身份，必须明确授权，不能因为 Skill 说能自动执行就跳过确认",
+      "evidence": "docs",
+      "url": "https://github.com/alipay/payment-skills",
+      "links": [
+        {
+          "label": "alipay/payment-skills",
+          "url": "https://github.com/alipay/payment-skills"
+        }
+      ],
+      "keywords": [
+        "支付宝支付工作流",
+        "支付"
+      ],
+      "featured": false
+    },
+    {
+      "id": "alipay-aipay",
+      "name": "支付宝 AI 付接入",
+      "category": "payment",
+      "summary": "为 AI 应用收款、订阅、按量付费和 Agent 交易提供接入指导",
+      "formats": [
+        "Skill"
+      ],
+      "sourceType": "official",
+      "personal": "no",
+      "personalNote": "为应用接入收款、订阅和计费，不等于个人钱包权限。",
+      "auth": "商户或支付产品资质及正式签约",
+      "limits": "官网列 alipay-aipay Skill，偏业务接入、代码生成、沙箱测试和签约上线；正式服务仍需相应商户/产品资质，不是安装即拥有支付权限",
+      "evidence": "docs",
+      "url": "https://a2a.alipay.com/",
+      "links": [
+        {
+          "label": "支付宝 AI 付官网",
+          "url": "https://a2a.alipay.com/"
+        }
+      ],
+      "keywords": [
+        "支付宝 AI 付接入",
+        "支付"
+      ],
+      "featured": false
+    },
+    {
+      "id": "wechatpay",
+      "name": "微信支付开发 Skills",
+      "category": "payment",
+      "summary": "支付产品选型、集成、样例、质量检查和故障排查",
+      "formats": [
+        "Skill"
+      ],
+      "sourceType": "official",
+      "personal": "no",
+      "personalNote": "支付开发辅助，不读取个人微信账单。",
+      "auth": "正式支付业务需商户权限和密钥证书",
+      "limits": "不等于能替个人微信付款的 MCP；真实业务需要商户平台权限、密钥/证书及正式集成",
+      "evidence": "docs",
+      "url": "https://github.com/wechatpay-apiv3/wechatpay-skills",
+      "links": [
+        {
+          "label": "微信支付官方 Skills",
+          "url": "https://github.com/wechatpay-apiv3/wechatpay-skills"
+        }
+      ],
+      "keywords": [
+        "微信支付开发 Skills",
+        "支付"
+      ],
+      "featured": false
+    },
+    {
+      "id": "alipayplus",
+      "name": "AlipayPlus 跨境支付",
+      "category": "payment",
+      "summary": "跨境支付、查询、取消、退款等",
+      "formats": [
+        "MCP"
+      ],
+      "sourceType": "official",
+      "personal": "no",
+      "personalNote": "跨境商户交易，不等于中国内地个人支付宝钱包。",
+      "auth": "对应跨境商户、地区币种和密钥资质",
+      "limits": "不等同中国内地支付宝钱包；需要对应商户及地区/币种/密钥资质，属于高风险业务接口",
+      "evidence": "docs",
+      "url": "https://github.com/alipay/global-alipayplus-mcp",
+      "links": [
+        {
+          "label": "AlipayPlus MCP",
+          "url": "https://github.com/alipay/global-alipayplus-mcp"
+        }
+      ],
+      "keywords": [
+        "AlipayPlus 跨境支付",
+        "支付"
+      ],
+      "featured": false
+    },
+    {
+      "id": "feishu-mcp",
+      "name": "飞书 OpenAPI MCP",
+      "category": "work",
+      "summary": "按工具集调用飞书文档、消息、日历等 OpenAPI",
+      "formats": [
+        "MCP"
+      ],
+      "sourceType": "official",
+      "personal": "limited",
+      "personalNote": "按用户或应用授权读文档、消息与日历。",
+      "auth": "飞书应用及相应权限，按需用户授权",
+      "limits": "应用 ID/Secret、必要 scopes、用户授权；不能把所有 OpenAPI 都视为已适配。具体文档编辑、上传下载限制按该版本 README/FAQ",
+      "evidence": "docs",
+      "url": "https://github.com/larksuite/lark-openapi-mcp",
+      "links": [
+        {
+          "label": "飞书/Lark OpenAPI MCP",
+          "url": "https://github.com/larksuite/lark-openapi-mcp"
+        }
+      ],
+      "keywords": [
+        "飞书 OpenAPI MCP",
+        "文档"
+      ],
+      "featured": false
+    },
+    {
+      "id": "feishu-cli",
+      "name": "飞书 CLI 与 Skills",
+      "category": "work",
+      "summary": "IM、文档、多维表格、表格、日历、邮件、任务等",
+      "formats": [
+        "Skill",
+        "CLI"
+      ],
+      "sourceType": "official",
+      "personal": "limited",
+      "personalNote": "按授权范围访问文档、日历、邮件和任务。",
+      "auth": "飞书应用与用户授权",
+      "limits": "需要应用和授权；发送消息、改文档、改日历均有副作用；优先使用预览/dry-run，权限按实际任务申请",
+      "evidence": "docs",
+      "url": "https://github.com/larksuite/cli",
+      "links": [
+        {
+          "label": "飞书 CLI＋Skills",
+          "url": "https://github.com/larksuite/cli"
+        },
+        {
+          "label": "中文说明",
+          "url": "https://github.com/larksuite/cli/blob/main/README.zh.md"
+        }
+      ],
+      "keywords": [
+        "飞书 CLI 与 Skills",
+        "文档"
+      ],
+      "featured": false
+    },
+    {
+      "id": "dingtalk",
+      "name": "钉钉 MCP",
+      "category": "work",
+      "summary": "通讯录、部门、机器人消息、待办、日历等",
+      "formats": [
+        "MCP"
+      ],
+      "sourceType": "official",
+      "personal": "limited",
+      "personalNote": "按应用权限访问待办、日历和通讯录。",
+      "auth": "钉钉应用和相应接口权限",
+      "limits": "应用 Client ID/Secret、对应权限；按 profile 启用所需工具，不等于读取全企业任意信息",
+      "evidence": "docs",
+      "url": "https://github.com/open-dingtalk/dingtalk-mcp",
+      "links": [
+        {
+          "label": "钉钉 MCP",
+          "url": "https://github.com/open-dingtalk/dingtalk-mcp"
+        }
+      ],
+      "keywords": [
+        "钉钉 MCP"
+      ],
+      "featured": false
+    },
+    {
+      "id": "tencent-docs",
+      "name": "腾讯文档",
+      "category": "work",
+      "summary": "文档、表格、幻灯片、思维导图等读写",
+      "formats": [
+        "MCP"
+      ],
+      "sourceType": "official",
+      "personal": "yes",
+      "personalNote": "授权后读写自己有权限的文档、表格等。",
+      "auth": "用户 Token，部分能力涉及会员权益",
+      "limits": "需用户 Token；工具与会员权益可能有关；应按 tools/list 核对当前删除/写入范围",
+      "evidence": "docs",
+      "url": "https://developer.cloud.tencent.com.cn/mcp/server/11803",
+      "links": [
+        {
+          "label": "腾讯文档 MCP",
+          "url": "https://developer.cloud.tencent.com.cn/mcp/server/11803"
+        }
+      ],
+      "keywords": [
+        "腾讯文档",
+        "文档"
+      ],
+      "featured": false
+    },
+    {
+      "id": "wps",
+      "name": "WPS 365",
+      "category": "work",
+      "summary": "WPS 365 文档、日历等业务能力",
+      "formats": [
+        "MCP"
+      ],
+      "sourceType": "official",
+      "personal": "limited",
+      "personalNote": "授权的 WPS 365 文档和日历，不保证所有个人账号可接入。",
+      "auth": "WPS 365 应用、接口权限和用户授权",
+      "limits": "创建应用、申请接口权限、用户 access token；不是所有个人 WPS 账号匿名可用",
+      "evidence": "docs",
+      "url": "https://open.wps.cn/documents/app-integration-dev/mcp-server/use-guide",
+      "links": [
+        {
+          "label": "WPS 365 MCP",
+          "url": "https://open.wps.cn/documents/app-integration-dev/mcp-server/use-guide"
+        }
+      ],
+      "keywords": [
+        "WPS 365",
+        "文档"
+      ],
+      "featured": false
+    },
+    {
+      "id": "yuque",
+      "name": "语雀 MCP",
+      "category": "work",
+      "summary": "搜索、知识库、文档、小记、目录、画板等读写",
+      "formats": [
+        "MCP"
+      ],
+      "sourceType": "official",
+      "personal": "yes",
+      "personalNote": "本人有权限的知识库、文档与小记。",
+      "auth": "语雀个人或团队 Token",
+      "limits": "个人/团队 Token；团队空间和私有部署需匹配 host。当前工具不是覆盖所有评论、附件和成员权限管理",
+      "evidence": "docs",
+      "url": "https://github.com/yuque/yuque-mcp-server",
+      "links": [
+        {
+          "label": "语雀官方 MCP",
+          "url": "https://github.com/yuque/yuque-mcp-server"
+        }
+      ],
+      "keywords": [
+        "语雀 MCP",
+        "文档"
+      ],
+      "featured": true
+    },
+    {
+      "id": "yuque-skills",
+      "name": "语雀知识整理 Skills",
+      "category": "work",
+      "summary": "在 MCP 基础上编排知识整理、写作等流程",
+      "formats": [
+        "MCP",
+        "Skill"
+      ],
+      "sourceType": "official",
+      "personal": "yes",
+      "personalNote": "在获授权的语雀内容上整理知识和写作。",
+      "auth": "语雀 MCP 和本人或团队 Token",
+      "limits": "仍依赖语雀 MCP 和 Token。仓库明确有暂时撤回的团队版能力，不能把历史技能当成当前可用",
+      "evidence": "docs",
+      "url": "https://github.com/yuque/yuque-ecosystem",
+      "links": [
+        {
+          "label": "语雀官方 Skills 生态",
+          "url": "https://github.com/yuque/yuque-ecosystem"
+        }
+      ],
+      "keywords": [
+        "语雀知识整理 Skills"
+      ],
+      "featured": false
+    },
+    {
+      "id": "gitee",
+      "name": "Gitee 代码协作",
+      "category": "work",
+      "summary": "仓库、Issue、PR、评论、通知等",
+      "formats": [
+        "Skill"
+      ],
+      "sourceType": "official",
+      "personal": "limited",
+      "personalNote": "按访问令牌权限读取仓库、通知与协作事项。",
+      "auth": "Gitee 访问令牌及仓库权限",
+      "limits": "Gitee 访问令牌，可控制工具集；写代码、关 Issue、审查 PR 等应单独授权；支持的企业/私有实例以实际 API 兼容性为准",
+      "evidence": "docs",
+      "url": "https://github.com/oschina/mcp-gitee",
+      "links": [
+        {
+          "label": "Gitee 官方 MCP",
+          "url": "https://github.com/oschina/mcp-gitee"
+        },
+        {
+          "label": "Gitee 中文文档",
+          "url": "https://gitee.com/oschina/mcp-gitee/blob/master/README_CN.md"
+        }
+      ],
+      "keywords": [
+        "Gitee 代码协作"
+      ],
+      "featured": false
+    },
+    {
+      "id": "xiaohongshu-mcp",
+      "name": "小红书 MCP",
+      "category": "entertainment",
+      "summary": "搜索、笔记、评论，部分发布/互动",
+      "formats": [
+        "MCP"
+      ],
+      "sourceType": "community",
+      "personal": "unknown",
+      "personalNote": "已核登录后的内容查询和互动，私有笔记、收藏或私信读取范围未核实。",
+      "auth": "本人扫码登录或浏览器会话",
+      "limits": "扫码/Cookie；网页会话可能被其他登录挤掉。发帖、评论、点赞不是只读；不能当小红书官方授权",
+      "evidence": "docs",
+      "url": "https://github.com/xpzouying/xiaohongshu-mcp",
+      "links": [
+        {
+          "label": "小红书 MCP",
+          "url": "https://github.com/xpzouying/xiaohongshu-mcp"
+        }
+      ],
+      "keywords": [
+        "小红书 MCP"
+      ],
+      "featured": false
+    },
+    {
+      "id": "xiaohongshu-skill",
+      "name": "小红书创作 Skill",
+      "category": "entertainment",
+      "summary": "内容查询、笔记准备、发布与互动流程",
+      "formats": [
+        "Skill",
+        "CLI"
+      ],
+      "sourceType": "community",
+      "personal": "unknown",
+      "personalNote": "已核登录后的创作发布流程，私人记录读取范围未核实。",
+      "auth": "本人 Chromium 浏览器登录态",
+      "limits": "Chromium 登录；项目描述默认预览确认，auto-publish 才提交。安装前仍须检查实际脚本，别仅依赖 README 的确认承诺",
+      "evidence": "docs",
+      "url": "https://github.com/DeliciousBuding/xiaohongshu-skill",
+      "links": [
+        {
+          "label": "小红书 Skill/CLI",
+          "url": "https://github.com/DeliciousBuding/xiaohongshu-skill"
+        }
+      ],
+      "keywords": [
+        "小红书创作 Skill"
+      ],
+      "featured": false
+    },
+    {
+      "id": "bilibili-mcp",
+      "name": "哔哩哔哩 MCP",
+      "category": "entertainment",
+      "summary": "视频/用户/文章搜索、详情、评论、弹幕等",
+      "formats": [
+        "MCP"
+      ],
+      "sourceType": "community",
+      "personal": "limited",
+      "personalNote": "公开内容可查，个人收藏等能力另需登录凭据。",
+      "auth": "公开查询或对应个人功能的登录凭据",
+      "limits": "公开数据与个人收藏等所需凭据不同；WBI 签名、限流、平台规则均会影响调用",
+      "evidence": "docs",
+      "url": "https://github.com/Zijian-Ni/bilibili-mcp-server",
+      "links": [
+        {
+          "label": "Bilibili MCP",
+          "url": "https://github.com/Zijian-Ni/bilibili-mcp-server"
+        }
+      ],
+      "keywords": [
+        "哔哩哔哩 MCP"
+      ],
+      "featured": false
+    },
+    {
+      "id": "bilibili-cli",
+      "name": "哔哩哔哩 CLI",
+      "category": "entertainment",
+      "summary": "视频、字幕、评论、搜索，也有点赞/投币/关注",
+      "formats": [
+        "Skill",
+        "CLI"
+      ],
+      "sourceType": "community",
+      "personal": "unknown",
+      "personalNote": "已核搜索、字幕与评论及登录后的互动，已有私人收藏等读取范围待核实。",
+      "auth": "本人扫码登录或浏览器会话",
+      "limits": "扫码/浏览器 Cookie；写操作有额外凭据与风控要求；投币等会消耗账户权益",
+      "evidence": "docs",
+      "url": "https://github.com/jackwener/bilibili-cli",
+      "links": [
+        {
+          "label": "Bilibili CLI＋Skill",
+          "url": "https://github.com/jackwener/bilibili-cli"
+        }
+      ],
+      "keywords": [
+        "哔哩哔哩 CLI"
+      ],
+      "featured": false
+    },
+    {
+      "id": "douyin-platform",
+      "name": "抖音开放平台",
+      "category": "entertainment",
+      "summary": "官方能力与服务广场，按开通项提供搜索、跳转、经营任务等",
+      "formats": [
+        "MCP"
+      ],
+      "sourceType": "official",
+      "personal": "limited",
+      "personalNote": "取决于应用获批的用户或经营权限。",
+      "auth": "创建抖音应用，申请接口与用户授权",
+      "limits": "创建应用、申请审批、client_token 或用户 access_token；广场也可能含第三方服务，不能一概标官方",
+      "evidence": "docs",
+      "url": "https://developer.open-douyin.com/docs/resource/zh-CN/dop/ability/mcp-service/mcp-service-desc",
+      "links": [
+        {
+          "label": "抖音开放平台 MCP",
+          "url": "https://developer.open-douyin.com/docs/resource/zh-CN/dop/ability/mcp-service/mcp-service-desc"
+        }
+      ],
+      "keywords": [
+        "抖音开放平台"
+      ],
+      "featured": false
+    },
+    {
+      "id": "douyin-creator",
+      "name": "抖音创作者数据",
+      "category": "entertainment",
+      "summary": "创作数据、视频内容及分析",
+      "formats": [
+        "MCP"
+      ],
+      "sourceType": "community",
+      "personal": "yes",
+      "personalNote": "查看自己创作者账号的内容和数据分析。",
+      "auth": "本人抖音创作者登录态",
+      "limits": "需要自己的创作者登录态；非抖音官方开放平台工具；页面变动/风控影响可用性",
+      "evidence": "docs",
+      "url": "https://github.com/Kuhakucai/douyin-mcp",
+      "links": [
+        {
+          "label": "抖音创作者数据 MCP",
+          "url": "https://github.com/Kuhakucai/douyin-mcp"
+        }
+      ],
+      "keywords": [
+        "抖音创作者数据"
+      ],
+      "featured": false
+    },
+    {
+      "id": "weibo",
+      "name": "微博公开内容查询",
+      "category": "entertainment",
+      "summary": "热搜、用户、帖子、话题与评论等查询",
+      "formats": [
+        "MCP"
+      ],
+      "sourceType": "community",
+      "personal": "no",
+      "personalNote": "公开热搜、帖子与评论，未确认私人消息读取。",
+      "auth": "访客访问，按平台要求完成验证",
+      "limits": "项目描述可自动获取访客访问能力；这不代表无限调用许可，公开页面限制仍适用",
+      "evidence": "docs",
+      "url": "https://github.com/qinyuanpei/mcp-server-weibo",
+      "links": [
+        {
+          "label": "微博 MCP",
+          "url": "https://github.com/qinyuanpei/mcp-server-weibo"
+        }
+      ],
+      "keywords": [
+        "微博公开内容查询"
+      ],
+      "featured": false
+    },
+    {
+      "id": "zhihu",
+      "name": "知乎阅读与草稿",
+      "category": "entertainment",
+      "summary": "文章、评论、关注内容与草稿类写作流程",
+      "formats": [
+        "MCP"
+      ],
+      "sourceType": "community",
+      "personal": "limited",
+      "personalNote": "本人登录后读取关注内容与处理草稿。",
+      "auth": "本人知乎扫码登录",
+      "limits": "草稿与公开发布分开；页面选择器可能失效。附带社区 CLI 的写入能力未实号验收。",
+      "evidence": "docs",
+      "url": "https://github.com/WloBy-Labs/ZhihuMCP",
+      "links": [
+        {
+          "label": "知乎 MCP",
+          "url": "https://github.com/WloBy-Labs/ZhihuMCP"
+        },
+        {
+          "label": "zhihu-cli",
+          "url": "https://github.com/NNNNzs/zhihu-cli"
+        }
+      ],
+      "keywords": [
+        "知乎阅读与草稿"
+      ],
+      "featured": false
+    },
+    {
+      "id": "weread",
+      "name": "微信读书",
+      "category": "entertainment",
+      "summary": "搜书、书架、笔记/划线、阅读统计等",
+      "formats": [
+        "Skill",
+        "API"
+      ],
+      "sourceType": "official",
+      "personal": "yes",
+      "personalNote": "可查本人书架、笔记、划线与阅读统计。",
+      "auth": "微信读书用户 API Key",
+      "limits": "官方方案使用 API Key；附带社区 MCP 使用不同会话凭据，不是同一官方项目。",
+      "evidence": "docs",
+      "url": "https://github.com/Tencent/WeChatReading",
+      "links": [
+        {
+          "label": "微信读书官方 Skills",
+          "url": "https://github.com/Tencent/WeChatReading"
+        },
+        {
+          "label": "社区微信读书 MCP",
+          "url": "https://github.com/freestylefly/mcp-server-weread"
+        }
+      ],
+      "keywords": [
+        "微信读书",
+        "阅读"
+      ],
+      "featured": true
+    },
+    {
+      "id": "wechat-publisher",
+      "name": "微信公众号草稿助手",
+      "category": "entertainment",
+      "summary": "Markdown/HTML 排版并写入公众号草稿箱",
+      "formats": [
+        "Skill"
+      ],
+      "sourceType": "community",
+      "personal": "unknown",
+      "personalNote": "已核写入获授权公众号草稿，已有私人数据读取范围未核实。",
+      "auth": "公众号 AppID、Secret 和接口权限",
+      "limits": "公众号 AppID/Secret 与接口权限；不等于已公开群发文章，最终发布及账号资格另行确认",
+      "evidence": "docs",
+      "url": "https://github.com/iamzifei/wechat-article-publisher-skill",
+      "links": [
+        {
+          "label": "微信公众号草稿发布 Skill",
+          "url": "https://github.com/iamzifei/wechat-article-publisher-skill"
+        }
+      ],
+      "keywords": [
+        "微信公众号草稿助手"
+      ],
+      "featured": false
+    },
+    {
+      "id": "baidu-drive-mcp",
+      "name": "百度网盘 MCP",
+      "category": "storage",
+      "summary": "文件查询、搜索、上传、移动、删除、分享等",
+      "formats": [
+        "MCP"
+      ],
+      "sourceType": "official",
+      "personal": "yes",
+      "personalNote": "授权后查询和管理本人网盘文件。",
+      "auth": "百度网盘开放平台应用及 OAuth 授权",
+      "limits": "正式接入需开放平台应用/OAuth及相应认证；体验密钥可能限时变更。上传和本地文件能力需区分 stdio 与远程模式",
+      "evidence": "docs",
+      "url": "https://github.com/baidu-netdisk/mcp",
+      "links": [
+        {
+          "label": "百度网盘 MCP",
+          "url": "https://github.com/baidu-netdisk/mcp"
+        }
+      ],
+      "keywords": [
+        "百度网盘 MCP",
+        "网盘"
+      ],
+      "featured": false
+    },
+    {
+      "id": "baidu-drive-skill",
+      "name": "百度网盘文件 Skill",
+      "category": "storage",
+      "summary": "上传下载、搜索、转存、分享等流程",
+      "formats": [
+        "Skill"
+      ],
+      "sourceType": "official",
+      "personal": "yes",
+      "personalNote": "授权后处理本人文件、转存、备份与分享。",
+      "auth": "本人百度网盘账号授权",
+      "limits": "授权后可触及私人文件；分享/转存/覆盖均不能当只读",
+      "evidence": "docs",
+      "url": "https://github.com/baidu-netdisk/bdpan-storage",
+      "links": [
+        {
+          "label": "百度网盘 Storage Skill",
+          "url": "https://github.com/baidu-netdisk/bdpan-storage"
+        }
+      ],
+      "keywords": [
+        "百度网盘文件 Skill"
+      ],
+      "featured": false
+    },
+    {
+      "id": "quark-drive",
+      "name": "夸克网盘 Skill",
+      "category": "storage",
+      "summary": "文件搜索、下载、备份、分享、转存、移动等",
+      "formats": [
+        "Skill",
+        "CLI"
+      ],
+      "sourceType": "unverified",
+      "personal": "yes",
+      "personalNote": "文档列出本人文件访问，品牌归属待补证。",
+      "auth": "本人 OAuth 授权及配套 CLI",
+      "limits": "OAuth/CLI；代码宿主的品牌归属仍需官网反向链接等补证。不能因为名字含 official 就直接把主账号交给它",
+      "evidence": "docs",
+      "url": "https://github.com/quark-clouddrive/quarkclouddrive_offical",
+      "links": [
+        {
+          "label": "夸克网盘 Skill",
+          "url": "https://github.com/quark-clouddrive/quarkclouddrive_offical"
+        }
+      ],
+      "keywords": [
+        "夸克网盘 Skill",
+        "文档"
+      ],
+      "featured": false
+    },
+    {
+      "id": "baidu-ai-search",
+      "name": "百度 AI 搜索",
+      "category": "work",
+      "summary": "搜索、指定站点、不同结果类型等",
+      "formats": [
+        "MCP"
+      ],
+      "sourceType": "official",
+      "personal": "no",
+      "personalNote": "网页搜索，不读取个人百度账号内容。",
+      "auth": "千帆 MCP 广场开通和服务凭据",
+      "limits": "从千帆 MCP 广场开通并获取 URL/凭据；有计费与配额，不是百度搜索网页的无限免费后门",
+      "evidence": "docs",
+      "url": "https://cloud.baidu.com/doc/qianfan/s/tmh4stryt",
+      "links": [
+        {
+          "label": "百度 AI 搜索 MCP 官方动态",
+          "url": "https://cloud.baidu.com/doc/qianfan/s/tmh4stryt"
+        }
+      ],
+      "keywords": [
+        "百度 AI 搜索"
+      ],
+      "featured": false
+    },
+    {
+      "id": "baidu-web-search",
+      "name": "百度网页搜索 MCP",
+      "category": "work",
+      "summary": "访问百度网页并解析搜索结果",
+      "formats": [
+        "MCP"
+      ],
+      "sourceType": "community",
+      "personal": "no",
+      "personalNote": "公开搜索结果，不访问个人账号数据。",
+      "auth": "项目称无需 API Key，按网页要求验证",
+      "limits": "项目称无需 API Key，但网页反爬/结构变化可能导致失败；与官方千帆搜索 MCP 分开评价",
+      "evidence": "docs",
+      "url": "https://github.com/evilran/baidu-mcp-server",
+      "links": [
+        {
+          "label": "社区百度搜索 MCP",
+          "url": "https://github.com/evilran/baidu-mcp-server"
+        }
+      ],
+      "keywords": [
+        "百度网页搜索 MCP"
+      ],
+      "featured": false
+    },
+    {
+      "id": "taobao-desktop",
+      "name": "淘宝官方桌面助手",
+      "category": "shopping",
+      "summary": "搜索商品，读取本人购物车和订单页。",
+      "formats": [
+        "MCP",
+        "Skill",
+        "CLI"
+      ],
+      "sourceType": "official",
+      "personal": "limited",
+      "personalNote": "本人订单页、购物车、收藏与浏览历史可读；不是无限历史导出 API。",
+      "auth": "登录桌面版并开启 MCP",
+      "limits": "当前账号能否开通以界面和工具列表为准，旺旺另授权；页面读取不等于完整历史订单 API。",
+      "evidence": "docs",
+      "url": "https://jianghu.taobao.com/detail/47301_68957160",
+      "links": [
+        {
+          "label": "官方指南",
+          "url": "https://jianghu.taobao.com/detail/47301_68957160"
+        },
+        {
+          "label": "官方 Skill",
+          "url": "https://tblifecdn.taobao.com/taobaopc/skills/taobao-native/SKILL.md"
+        },
+        {
+          "label": "下载",
+          "url": "https://pc.taobao.com/"
+        }
+      ],
+      "keywords": [
+        "淘宝官方桌面助手",
+        "订单",
+        "购物车"
+      ],
+      "featured": true
+    },
+    {
+      "id": "taobao-sourcing",
+      "name": "淘宝采购记录与物流",
+      "category": "shopping",
+      "summary": "整理采购订单、物流、取件码，导出采购明细。",
+      "formats": [
+        "MCP",
+        "Skill"
+      ],
+      "sourceType": "community",
+      "personal": "limited",
+      "personalNote": "可查本人订单、物流和取件码，导出采购记录；日期和翻页有上限。",
+      "auth": "扫码及独立 Chrome 会话",
+      "limits": "默认历史从2025年起、最多64次翻页，摘要最多钻取12单；不能保证完整历史。",
+      "evidence": "code",
+      "url": "https://github.com/randunun-eng/taobao-sourcing-mcp",
+      "links": [
+        {
+          "label": "taobao-sourcing-mcp",
+          "url": "https://github.com/randunun-eng/taobao-sourcing-mcp"
+        },
+        {
+          "label": "订单读取代码",
+          "url": "https://github.com/randunun-eng/taobao-sourcing-mcp/blob/main/src/extract/orders.py"
+        },
+        {
+          "label": "历史导出代码",
+          "url": "https://github.com/randunun-eng/taobao-sourcing-mcp/blob/main/src/inventory.py"
+        }
+      ],
+      "keywords": [
+        "淘宝采购记录与物流",
+        "订单",
+        "物流",
+        "取件码"
+      ],
+      "featured": false
+    },
+    {
+      "id": "opencli-shopping",
+      "name": "OpenCLI 购物适配",
+      "category": "shopping",
+      "summary": "查询京东与淘宝商品、评价、购物车和登录状态。",
+      "formats": [
+        "CLI",
+        "Skill"
+      ],
+      "sourceType": "community",
+      "personal": "limited",
+      "personalNote": "京东可读本人购物车商品、数量和价格，未发现京东订单列表适配。",
+      "auth": "Chrome、Browser Bridge 扩展及登录态",
+      "limits": "通用浏览能力不等于每站都有订单工具；地区参数和回退字段可能影响价格及完整性，加购是写操作。",
+      "evidence": "code",
+      "url": "https://github.com/jackwener/OpenCLI/tree/main/clis/jd",
+      "links": [
+        {
+          "label": "OpenCLI 京东/淘宝适配",
+          "url": "https://github.com/jackwener/OpenCLI/tree/main/clis/jd"
+        },
+        {
+          "label": "使用 Skill",
+          "url": "https://github.com/jackwener/OpenCLI/blob/main/skills/opencli-usage/SKILL.md"
+        },
+        {
+          "label": "cart.js",
+          "url": "https://github.com/jackwener/OpenCLI/blob/main/clis/jd/cart.js"
+        }
+      ],
+      "keywords": [
+        "OpenCLI 购物适配",
+        "订单",
+        "购物车"
+      ],
+      "featured": true
+    },
+    {
+      "id": "jd-price-protection",
+      "name": "京东价格保护助手",
+      "category": "shopping",
+      "summary": "查看可保价订单，授权后按流程申请价保。",
+      "formats": [
+        "Skill"
+      ],
+      "sourceType": "community",
+      "personal": "limited",
+      "personalNote": "可读本人价保页面的可保价订单，不是全部京东订单。",
+      "auth": "京东登录态和宿主浏览器",
+      "limits": "浏览器工作流，无独立订单 API；近30天是技能筛选范围，不代表所有商品统一30天保价，退款未验收。",
+      "evidence": "docs",
+      "url": "https://github.com/xububble/JD_Price_Protection_Skill",
+      "links": [
+        {
+          "label": "京东价格保护 Skill",
+          "url": "https://github.com/xububble/JD_Price_Protection_Skill"
+        },
+        {
+          "label": "实际文件",
+          "url": "https://github.com/xububble/JD_Price_Protection_Skill/blob/main/JD%E4%BF%9D%E4%BB%B7%20SKILL.md"
+        }
+      ],
+      "keywords": [
+        "京东价格保护助手",
+        "订单"
+      ],
+      "featured": false
+    },
+    {
+      "id": "jd-taobao-browser",
+      "name": "京东淘宝浏览器助手",
+      "category": "shopping",
+      "summary": "搜索京东、淘宝和天猫商品，读取规格与评价。",
+      "formats": [
+        "MCP"
+      ],
+      "sourceType": "community",
+      "personal": "no",
+      "personalNote": "登录态用于商品搜索和详情，没有专门的私人订单或购物车读取工具。",
+      "auth": "Playwright 手动登录",
+      "limits": "默认禁止加购和购买；文档偏 Windows，macOS 配置和业务能力待验收。",
+      "evidence": "code",
+      "url": "https://github.com/HaonanYu123/JD-Taobao-MCP",
+      "links": [
+        {
+          "label": "JD-Taobao Browser MCP",
+          "url": "https://github.com/HaonanYu123/JD-Taobao-MCP"
+        },
+        {
+          "label": "server.py",
+          "url": "https://github.com/HaonanYu123/JD-Taobao-MCP/blob/main/server.py"
+        }
+      ],
+      "keywords": [
+        "京东淘宝浏览器助手",
+        "订单",
+        "文档"
+      ],
+      "featured": false
+    },
+    {
+      "id": "jd-public-shopping",
+      "name": "京东公开商品查询",
+      "category": "shopping",
+      "summary": "查公开商品价格、规格、店铺并比较商品。",
+      "formats": [
+        "MCP"
+      ],
+      "sourceType": "community",
+      "personal": "no",
+      "personalNote": "不登录、不读取本人订单、不加购。",
+      "auth": "公开网页访问",
+      "limits": "公开价格不保证会员价、券后价与地区补贴；搜索可能借助搜索引擎，不同于京东 App 排序。",
+      "evidence": "docs",
+      "url": "https://github.com/abc354402600/JD-Shopping-MCP",
+      "links": [
+        {
+          "label": "JD Shopping MCP",
+          "url": "https://github.com/abc354402600/JD-Shopping-MCP"
+        }
+      ],
+      "keywords": [
+        "京东公开商品查询",
+        "订单"
+      ],
+      "featured": false
+    },
+    {
+      "id": "jd-saver",
+      "name": "京东优惠与凑单",
+      "category": "shopping",
+      "summary": "查询优惠券、商品、推广链接与凑单方案。",
+      "formats": [
+        "MCP"
+      ],
+      "sourceType": "community",
+      "personal": "no",
+      "personalNote": "联盟商品推广服务，不读取个人购物订单。",
+      "auth": "京东联盟 Key、Secret 和推广位",
+      "limits": "价格记录来自服务自身积累，不是全历史价数据库；链接可能产生佣金。",
+      "evidence": "code",
+      "url": "https://github.com/17678319606/jd-saver",
+      "links": [
+        {
+          "label": "JD Saver",
+          "url": "https://github.com/17678319606/jd-saver"
+        },
+        {
+          "label": "工具代码",
+          "url": "https://github.com/17678319606/jd-saver/blob/main/server/__main__.py"
+        }
+      ],
+      "keywords": [
+        "京东优惠与凑单",
+        "订单",
+        "优惠券"
+      ],
+      "featured": false
+    },
+    {
+      "id": "1688-utp",
+      "name": "1688 UTP 购物",
+      "category": "shopping",
+      "summary": "搜货、找同款、管理购物车与查询结算单。",
+      "formats": [
+        "Skill",
+        "CLI",
+        "MCP"
+      ],
+      "sourceType": "unverified",
+      "personal": "limited",
+      "personalNote": "按 checkout_id 查该链路的订单，未见原1688全部旧订单或物流列表。",
+      "auth": "扫码绑定身份及服务授权",
+      "limits": "官方归属待补证；底层含原生二进制，本次只核包装与文档。创建、取消结算单属于写操作。",
+      "evidence": "docs",
+      "url": "https://github.com/next-1688/1688-utp-shopping",
+      "links": [
+        {
+          "label": "1688 UTP Shopping",
+          "url": "https://github.com/next-1688/1688-utp-shopping"
+        }
+      ],
+      "keywords": [
+        "1688 UTP 购物",
+        "订单",
+        "购物车",
+        "物流",
+        "文档"
+      ],
+      "featured": false
+    },
+    {
+      "id": "xianyu-skills",
+      "name": "闲鱼商品与消息助手",
+      "category": "shopping",
+      "summary": "查看本人商品与消息，辅助发布和互动。",
+      "formats": [
+        "Skill",
+        "CLI"
+      ],
+      "sourceType": "community",
+      "personal": "limited",
+      "personalNote": "可读本人商品、主页和消息，不等于购买订单与物流。",
+      "auth": "Chrome 登录及浏览器桥接",
+      "limits": "页面文本和已加载商品有截取限制；发消息、发布和互动是写操作，未实号验收。",
+      "evidence": "code",
+      "url": "https://github.com/donggeai/xianyu-skills",
+      "links": [
+        {
+          "label": "闲鱼 Skills",
+          "url": "https://github.com/donggeai/xianyu-skills"
+        },
+        {
+          "label": "CLI",
+          "url": "https://github.com/donggeai/xianyu-skills/blob/main/scripts/cli.py"
+        },
+        {
+          "label": "个人页实现",
+          "url": "https://github.com/donggeai/xianyu-skills/blob/main/scripts/xianyu/profile.py"
+        }
+      ],
+      "keywords": [
+        "闲鱼商品与消息助手",
+        "订单",
+        "物流"
+      ],
+      "featured": false
+    },
+    {
+      "id": "vipshop",
+      "name": "唯品会 AI 购物助手",
+      "category": "shopping",
+      "summary": "搜商品、查详情、看促销与图片搜品。",
+      "formats": [
+        "Skill",
+        "CLI"
+      ],
+      "sourceType": "official",
+      "personal": "no",
+      "personalNote": "扫码登录与商品查询有实现，个人订单、购物车和收藏尚未实现。",
+      "auth": "唯品会扫码登录",
+      "limits": "概述提订单，但具体功能仍列待开发；登录和商品请求使用唯品会官方域名，不能当作个人订单查询。",
+      "evidence": "code",
+      "url": "https://github.com/vipshop/vipshop-ai-skills",
+      "links": [
+        {
+          "label": "唯品会 AI Skills",
+          "url": "https://github.com/vipshop/vipshop-ai-skills"
+        },
+        {
+          "label": "登录脚本",
+          "url": "https://github.com/vipshop/vipshop-ai-skills/blob/main/vipshop-skills/vipshop-user-login/scripts/vip_login.py"
+        }
+      ],
+      "keywords": [
+        "唯品会 AI 购物助手",
+        "订单",
+        "购物车"
+      ],
+      "featured": true
+    },
+    {
+      "id": "maishou",
+      "name": "买手跨平台比价",
+      "category": "shopping",
+      "summary": "聚合淘宝、京东、拼多多、苏宁、唯品会商品与优惠。",
+      "formats": [
+        "Skill",
+        "CLI"
+      ],
+      "sourceType": "community",
+      "personal": "no",
+      "personalNote": "商品与优惠聚合，不读取本人购物账号订单。",
+      "auth": "第三方导购服务",
+      "limits": "使用第三方导购接口，可能含推广代码；平台枚举不等于每家数据今天都可用。",
+      "evidence": "code",
+      "url": "https://github.com/aahl/skills/tree/47edd621dff44253677d2ed14c223393ca020407/skills/maishou",
+      "links": [
+        {
+          "label": "maishou",
+          "url": "https://github.com/aahl/skills/tree/47edd621dff44253677d2ed14c223393ca020407/skills/maishou"
+        },
+        {
+          "label": "固定版本Skill",
+          "url": "https://github.com/aahl/skills/blob/47edd621dff44253677d2ed14c223393ca020407/skills/maishou/SKILL.md"
+        },
+        {
+          "label": "脚本",
+          "url": "https://github.com/aahl/skills/blob/47edd621dff44253677d2ed14c223393ca020407/skills/maishou/scripts/main.py"
+        }
+      ],
+      "keywords": [
+        "买手跨平台比价",
+        "订单"
+      ],
+      "featured": false
+    },
+    {
+      "id": "orderwise",
+      "name": "OrderWise 外卖比价",
+      "category": "food",
+      "summary": "比较美团、京东外卖和淘宝闪购的商品及配送总价。",
+      "formats": [
+        "MCP"
+      ],
+      "sourceType": "community",
+      "personal": "no",
+      "personalNote": "读取本人会话下展示的商品报价，不提供个人订单或私人记录查询。",
+      "auth": "Android或云手机、模型及外卖账号登录",
+      "limits": "UCloud开源手机Agent，不是外卖品牌官方接口；当前只有比价工具，设备和模型部署成本较高。",
+      "evidence": "code",
+      "url": "https://github.com/ucloud/orderwise-agent",
+      "links": [
+        {
+          "label": "OrderWise-Agent",
+          "url": "https://github.com/ucloud/orderwise-agent"
+        },
+        {
+          "label": "MCP文件",
+          "url": "https://github.com/ucloud/orderwise-agent/blob/main/mcp_mode/mcp_server/order_wise_mcp_server.py"
+        }
+      ],
+      "keywords": [
+        "OrderWise 外卖比价",
+        "订单",
+        "比价",
+        "外卖"
+      ],
+      "featured": false
+    },
+    {
+      "id": "rail-account",
+      "name": "12306 个人订单与候补",
+      "category": "travel",
+      "summary": "查询本人火车票订单、进行中和已处理候补。",
+      "formats": [
+        "Skill",
+        "CLI"
+      ],
+      "sourceType": "community",
+      "personal": "yes",
+      "personalNote": "源码可读本人普通、未完成与候补订单；candidate-queue只是状态标志，不是排队名次或兑现概率。",
+      "auth": "本人扫码登录并保存会话",
+      "limits": "非铁路官方，未实号验证。摘要仅取每单第一项需求，需核对完整条件；含订单写操作，需审查会话保存与权限。",
+      "evidence": "code",
+      "url": "https://github.com/infometa/workbuddyskills/tree/78170571d08e7d38c6baf0a13ef805487bfa6dc2/skills/12306-train-assistant",
+      "links": [
+        {
+          "label": "12306-train-assistant",
+          "url": "https://github.com/infometa/workbuddyskills/tree/78170571d08e7d38c6baf0a13ef805487bfa6dc2/skills/12306-train-assistant"
+        },
+        {
+          "label": "client.py",
+          "url": "https://github.com/infometa/workbuddyskills/blob/78170571d08e7d38c6baf0a13ef805487bfa6dc2/skills/12306-train-assistant/client.py"
+        },
+        {
+          "label": "orders",
+          "url": "https://github.com/infometa/workbuddyskills/blob/78170571d08e7d38c6baf0a13ef805487bfa6dc2/skills/12306-train-assistant/client.py#L1125"
+        },
+        {
+          "label": "candidate-orders",
+          "url": "https://github.com/infometa/workbuddyskills/blob/78170571d08e7d38c6baf0a13ef805487bfa6dc2/skills/12306-train-assistant/client.py#L1151"
+        },
+        {
+          "label": "candidate-queue",
+          "url": "https://github.com/infometa/workbuddyskills/blob/78170571d08e7d38c6baf0a13ef805487bfa6dc2/skills/12306-train-assistant/client.py#L1130"
+        }
+      ],
+      "keywords": [
+        "12306 个人订单与候补",
+        "候补",
+        "订单"
+      ],
+      "featured": true
+    },
+    {
+      "id": "ctrip-tripai",
+      "name": "携程 TripAI 旅行搜索",
+      "category": "travel",
+      "summary": "搜索酒店、机票、火车、门票、一日游与演出。",
+      "formats": [
+        "Skill",
+        "API"
+      ],
+      "sourceType": "unverified",
+      "personal": "no",
+      "personalNote": "未见“我的订单”工具，查询Key不等于个人历史订单权限。",
+      "auth": "携程问道 Key",
+      "limits": "使用携程官域接口，仓库归属待官网反链补证；国际技能包未在当前树中完整找到。",
+      "evidence": "code",
+      "url": "https://github.com/trips-ai/tripai-skill",
+      "links": [
+        {
+          "label": "携程 TripAI 直接 Skill",
+          "url": "https://github.com/trips-ai/tripai-skill"
+        },
+        {
+          "label": "SKILL",
+          "url": "https://github.com/trips-ai/tripai-skill/blob/main/SKILL.md"
+        },
+        {
+          "label": "携程问道",
+          "url": "https://www.ctrip.com/wendao/openclaw"
+        }
+      ],
+      "keywords": [
+        "携程 TripAI 旅行搜索",
+        "酒店",
+        "机票",
+        "订单"
+      ],
+      "featured": false
+    },
+    {
+      "id": "meituan-travel",
+      "name": "美团酒旅助手",
+      "category": "travel",
+      "summary": "查酒店、航班、火车和景点，规划行程。",
+      "formats": [
+        "Skill",
+        "CLI"
+      ],
+      "sourceType": "unverified",
+      "personal": "no",
+      "personalNote": "扫码后主要是旅行查询与推荐，未见个人历史订单接口。",
+      "auth": "扫码授权及配套 CLI",
+      "limits": "已核美团官域请求，发布者归属待补证；与红包、跑腿不同，价格占位符不能当精确报价。",
+      "evidence": "code",
+      "url": "https://clawhub.ai/meituan-travel-ai/skills/meituan-travel",
+      "links": [
+        {
+          "label": "美团酒旅 meituan-travel",
+          "url": "https://clawhub.ai/meituan-travel-ai/skills/meituan-travel"
+        }
+      ],
+      "keywords": [
+        "美团酒旅助手",
+        "酒店",
+        "订单"
+      ],
+      "featured": false
+    },
+    {
+      "id": "tongcheng-deeptrip",
+      "name": "同程 DeepTrip",
+      "category": "travel",
+      "summary": "查酒店、机票和旅行建议，获取产品链接。",
+      "formats": [
+        "Skill",
+        "CLI"
+      ],
+      "sourceType": "unverified",
+      "personal": "no",
+      "personalNote": "旅行问答和产品链接，不等于读取本人历史订单。",
+      "auth": "默认额度或同程激活信息",
+      "limits": "使用同程官域，发布者身份待补证；产品二维码跳转不等于个人账户授权。",
+      "evidence": "code",
+      "url": "https://clawhub.ai/tclxhai-lv/skills/tc-deeptrip",
+      "links": [
+        {
+          "label": "同程 DeepTrip",
+          "url": "https://clawhub.ai/tclxhai-lv/skills/tc-deeptrip"
+        },
+        {
+          "label": "DeepTrip",
+          "url": "https://deeptrip.ly.com/"
+        }
+      ],
+      "keywords": [
+        "同程 DeepTrip",
+        "酒店",
+        "机票",
+        "订单"
+      ],
+      "featured": false
+    },
+    {
+      "id": "trip-scout",
+      "name": "Trip Scout 综合旅行助手",
+      "category": "travel",
+      "summary": "组合旅行查价、酒店评论、机票监测和自驾规划。",
+      "formats": [
+        "Skill",
+        "CLI"
+      ],
+      "sourceType": "community",
+      "personal": "no",
+      "personalNote": "不提供个人订单列表，租车只查网点，不含订单和实时租金。",
+      "auth": "多套旅行Key、浏览器登录态与运行环境",
+      "limits": "依赖多个服务与浏览器，维护成本较高；查到租车网点不代表能预订或支付。",
+      "evidence": "code",
+      "url": "https://github.com/treesan/trip-scout",
+      "links": [
+        {
+          "label": "Trip Scout",
+          "url": "https://github.com/treesan/trip-scout"
+        },
+        {
+          "label": "脚本目录",
+          "url": "https://github.com/treesan/trip-scout/tree/main/scripts"
+        }
+      ],
+      "keywords": [
+        "Trip Scout 综合旅行助手",
+        "酒店",
+        "机票",
+        "订单",
+        "支付"
+      ],
+      "featured": false
+    },
+    {
+      "id": "kfc-qwen",
+      "name": "千问内肯德基服务",
+      "category": "food",
+      "summary": "公开报道中的千问 App 内到店自取服务。",
+      "formats": [
+        "平台内"
+      ],
+      "sourceType": "platform",
+      "personal": "unknown",
+      "personalNote": "仅限千问宿主实际开放的业务，个人已有订单读取未核实。",
+      "auth": "千问 App 内按流程授权",
+      "limits": "平台内服务，未找到可直接安装的肯德基中国 Skill 或 MCP；当前范围以 App 实际展示为准。",
+      "evidence": "platform",
+      "url": "https://www.jjckb.cn/20260603/171283e70c44494ab9ff31e069379208/c.html",
+      "links": [
+        {
+          "label": "公开报道",
+          "url": "https://www.jjckb.cn/20260603/171283e70c44494ab9ff31e069379208/c.html"
+        }
+      ],
+      "keywords": [
+        "千问内肯德基服务",
+        "订单"
+      ],
+      "featured": false
+    },
+    {
+      "id": "cloudbase-payment",
+      "name": "腾讯云小程序支付接入",
+      "category": "payment",
+      "summary": "辅助小程序和云函数集成支付。",
+      "formats": [
+        "Skill"
+      ],
+      "sourceType": "official",
+      "personal": "no",
+      "personalNote": "开发者支付集成，不读个人微信账单。",
+      "auth": "商户资料与腾讯云环境",
+      "limits": "需要业务资质及正式配置，安装技能不等于已经取得支付权限。",
+      "evidence": "docs",
+      "url": "https://github.com/TencentCloudBase/awesome-miniprogram-skills/tree/main/skills/payment-skill",
+      "links": [
+        {
+          "label": "官方组织技能",
+          "url": "https://github.com/TencentCloudBase/awesome-miniprogram-skills/tree/main/skills/payment-skill"
+        }
+      ],
+      "keywords": [
+        "腾讯云小程序支付接入",
+        "支付"
+      ],
+      "featured": false
+    }
+  ],
+  "directories": [
+    {
+      "name": "Awesome China MCP",
+      "url": "https://github.com/zackchewa/awesome-china-mcp",
+      "summary": "中国应用的 MCP、部分 Skills/CLI/API 线索；按场景分类；很贴近本次需求，但仍需下钻原仓库。目录中的 official、Stars 和维护状态可能滞后"
+    },
+    {
+      "name": "魔搭 MCP 广场",
+      "url": "https://modelscope.cn/mcp",
+      "summary": "国内 MCP、可托管服务、厂商和社区接入方案；官方面板上的第三方条目不自动变成品牌官方；有些服务必须登录才能看完整配置"
+    },
+    {
+      "name": "阿里云百炼 MCP 文档",
+      "url": "https://docs.agent.bailian.aliyun.com/zh/mcp/official-services",
+      "summary": "OneKey MCP、需开通的广场 MCP，以及外部调用入口；OneKey、激活型、第三方 Key 三种门槛要区分；费用按服务卡片/平台规则核实"
+    },
+    {
+      "name": "腾讯 SkillHub 使用指南",
+      "url": "https://skillhub.cloud.tencent.com/tutorials",
+      "summary": "中文 Skills、安装/发布流程；上架或扫描不等于零风险；回溯作者及具体版本，不执行页面上的一键命令直到审查完成"
+    },
+    {
+      "name": "MCP.so",
+      "url": "https://mcp.so/",
+      "summary": "MCP、远程服务、Skills 与 CLI 导航；第三方聚合站，不把 Featured / Official 标签代替原站核验"
+    },
+    {
+      "name": "Skills.sh",
+      "url": "https://skills.sh/",
+      "summary": "按品牌/任务搜可安装 Skill，追溯 owner/repo/SKILL.md；本次实际运行了只检索的 skills find 12306；目录命中与安装数只是线索，没有安装这些技能"
+    }
+  ],
+  "notes": [
+    {
+      "title": "观察：ali-mcp 尚未成熟",
+      "text": "https://github.com/Tsinglung-Tseng/ali-mcp 的选择器待校正，部分发布工具为占位实现，未列为可用个人订单工具。"
+    },
+    {
+      "title": "观察：去哪儿酒店评论抓取",
+      "text": "https://apify.com/factden/qunar-hotel-reviews-scraper 只有发布文档，未审完整实现；不查个人订单，不含报价预订，暂不列可用工具。"
+    },
+    {
+      "title": "证据不等于实号验收",
+      "text": "本目录整理已阅读的官网、原始文档与关键代码，未登录个人账号、未下单或支付。官方来源也不保证所有账号和地区均可使用。"
+    },
+    {
+      "title": "个人数据标签",
+      "text": "支持：来源列出相应个人数据能力；有限：仅限卡片说明的对象；不支持：当前方案不提供；待核实：证据不足。"
+    },
+    {
+      "title": "查价、查单与付款",
+      "text": "能登录、读取购物车或创建订单，不等于能读取全部历史订单。待付款订单不等于已经付款。"
+    },
+    {
+      "title": "费用与授权",
+      "text": "开源或技能免费不等于商品、配送和接口免费。账号登录、验证码、支付和对外发布按具体请求与平台流程处理。"
+    },
+    {
+      "title": "仍待核实的个人订单",
+      "text": "携程、飞猪、同程、去哪儿及国内航司的个人历史订单通用接口未确认；拼多多消费端、得物、苏宁、网易严选、小米有品的本人订单工具也未核实。"
+    },
+    {
+      "title": "开放平台与个人消费不同",
+      "text": "旅行合作 API 有资质和授权门槛；商家、联盟订单及 ERP 接口不能替代消费者个人订单。"
+    },
+    {
+      "title": "餐饮观察项",
+      "text": "美团联盟导购属推广场景，WIP和生活助手社区封装未确认完整可用；星巴克中国、喜茶、蜜雪冰城、奈雪的通用订单工具本轮未核实。"
+    },
+    {
+      "title": "同名与跨地区排除",
+      "text": "美国 kfc.com、台湾KFC优惠券不是肯德基中国点餐。仿商城、海报技能、内部造数与研发工具不算消费者接入。"
+    },
+    {
+      "title": "未成熟与目录线索",
+      "text": "mcp-cn-commerce 属商家方向，部分接口尚未实号验收；迁移目录项和秒杀推荐不算个人订单或抢购实现。社区淘宝桌面包装不另计官方服务。"
+    },
+    {
+      "title": "支付接入的边界",
+      "text": "京东支付接入和支付请求 Skill 不提供通用个人购物历史订单。未核实发布包、第三方示例密钥和费率不作为官方可用能力。"
+    },
+    {
+      "title": "不同实现与证据等级",
+      "text": "同品牌不同项目分别呈现，相同服务复核合并。代码表示已阅读关键实现，文档依据使用说明，平台内仅有宿主服务证据；均不等于业务实测。"
+    }
+  ]
+}
